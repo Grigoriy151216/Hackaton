@@ -1,0 +1,53 @@
+2026-12-12 18:40:25 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:40:25 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:40:25 [ERROR] integrity: Проверка целостности НЕ пройдена: SHA-256 не совпадает: ожидался 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7, вычислен 39c133a0e4e522a5666818a5ea504f941661c29a37a87e68e12a0b269af386e3
+2026-12-12 18:40:25 [CRITICAL] integrity: [SECURITY ALERT] Отчет был скомпрометирован!
+2026-12-12 18:40:25 [ERROR] integrity: Проверка целостности НЕ пройдена: SHA-256 не совпадает: ожидался 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7, вычислен 39c133a0e4e522a5666818a5ea504f941661c29a37a87e68e12a0b269af386e3
+2026-12-12 18:40:25 [CRITICAL] integrity: [SECURITY ALERT] Отчет был скомпрометирован!
+2026-12-12 18:40:26 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:40:26 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:40:28 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:40:29 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:40:43 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:40:46 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:40:47 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:40:48 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:46:28 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:47:50 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:47:56 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:48:05 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 7a1d90ab80d35eb28ad183d0fbda2516cc271431350cd05acab5624112ea3daa
+2026-12-12 18:48:10 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 7a1d90ab80d35eb28ad183d0fbda2516cc271431350cd05acab5624112ea3daa
+2026-12-12 18:48:26 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:54:05 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:54:55 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:55:10 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:57:04 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 18:57:16 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 19:45:07 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 19:45:45 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 19:45:51 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 19:46:18 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 19:48:18 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 19:52:57 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 19:53:15 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 19:53:16 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 19:53:34 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 19:53:45 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 19:53:50 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 7a1d90ab80d35eb28ad183d0fbda2516cc271431350cd05acab5624112ea3daa
+2026-12-12 19:53:57 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 7a1d90ab80d35eb28ad183d0fbda2516cc271431350cd05acab5624112ea3daa
+2026-12-12 19:54:10 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 19:58:07 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 9056a7a0cd647859e85dee3c1e5f67f10b28f0f7e1cbeb3f95251d06adb8b5c5
+2026-12-12 20:05:49 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 20:13:03 [ERROR] integrity: Проверка целостности НЕ пройдена: SHA-256 не совпадает: ожидался 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b4, вычислен 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 20:13:03 [CRITICAL] integrity: [SECURITY ALERT] Отчет был скомпрометирован!
+2026-12-12 20:13:06 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 20:13:50 [ERROR] integrity: Проверка целостности НЕ пройдена: SHA-256 не совпадает: ожидался 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b4, вычислен 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 20:13:50 [CRITICAL] integrity: [SECURITY ALERT] Отчет был скомпрометирован!
+2026-12-12 20:23:34 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 20:23:40 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 20:26:33 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 7a1d90ab80d35eb28ad183d0fbda2516cc271431350cd05acab5624112ea3daa
+2026-12-12 20:27:04 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 7a1d90ab80d35eb28ad183d0fbda2516cc271431350cd05acab5624112ea3daa
+2026-12-12 20:27:47 [INFO] integrity: Отчёт сохранён: report.json, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 20:29:16 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 20:29:23 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12 20:32:45 [INFO] integrity: Целостность отчёта подтверждена, SHA-256 = 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7

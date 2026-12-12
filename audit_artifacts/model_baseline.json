@@ -1,0 +1,91 @@
+{
+  "created": "2026-12-12T20:27:47",
+  "objects": {
+    "100014": {
+      "encryption_status": null,
+      "name": "±0,000 - Базовый уровень",
+      "object_type": "{C3CE17FF-6F28-411F-B18D-74FE957B2BA8}",
+      "security_level": null
+    },
+    "100015": {
+      "encryption_status": null,
+      "name": "±0,000 - Уровень 1",
+      "object_type": "{C3CE17FF-6F28-411F-B18D-74FE957B2BA8}",
+      "security_level": null
+    },
+    "100016": {
+      "encryption_status": "None",
+      "name": "Стена: 200,00 мм",
+      "object_type": "{4329112A-6B65-48D9-9DA8-ABF1F8F36327}",
+      "security_level": "Top_Secret"
+    },
+    "100017": {
+      "encryption_status": "None",
+      "name": "Стена: 200,00 мм",
+      "object_type": "{4329112A-6B65-48D9-9DA8-ABF1F8F36327}",
+      "security_level": "Top_Secret"
+    },
+    "100018": {
+      "encryption_status": null,
+      "name": "Соединение",
+      "object_type": "{97675473-CA62-4EA4-BC6E-BB2CA57B7E67}",
+      "security_level": null
+    },
+    "100019": {
+      "encryption_status": "AES-256",
+      "name": "Стена: 200,00 мм",
+      "object_type": "{4329112A-6B65-48D9-9DA8-ABF1F8F36327}",
+      "security_level": "Top_Secret"
+    },
+    "100020": {
+      "encryption_status": null,
+      "name": "Соединение",
+      "object_type": "{97675473-CA62-4EA4-BC6E-BB2CA57B7E67}",
+      "security_level": null
+    },
+    "100021": {
+      "encryption_status": "AES-256",
+      "name": "Стена: 200,00 мм",
+      "object_type": "{4329112A-6B65-48D9-9DA8-ABF1F8F36327}",
+      "security_level": "Top_Secret"
+    },
+    "100022": {
+      "encryption_status": null,
+      "name": "Соединение",
+      "object_type": "{97675473-CA62-4EA4-BC6E-BB2CA57B7E67}",
+      "security_level": null
+    },
+    "100023": {
+      "encryption_status": "None",
+      "name": "Стена: 200,00 мм",
+      "object_type": "{4329112A-6B65-48D9-9DA8-ABF1F8F36327}",
+      "security_level": "Confidential"
+    },
+    "100024": {
+      "encryption_status": null,
+      "name": "Соединение",
+      "object_type": "{97675473-CA62-4EA4-BC6E-BB2CA57B7E67}",
+      "security_level": null
+    },
+    "100025": {
+      "encryption_status": "AES-256",
+      "name": "Стена: 200,00 мм",
+      "object_type": "{4329112A-6B65-48D9-9DA8-ABF1F8F36327}",
+      "security_level": "Public"
+    },
+    "100026": {
+      "encryption_status": null,
+      "name": "Соединение",
+      "object_type": "{97675473-CA62-4EA4-BC6E-BB2CA57B7E67}",
+      "security_level": null
+    },
+    "100027": {
+      "encryption_status": null,
+      "name": "Соединение",
+      "object_type": "{97675473-CA62-4EA4-BC6E-BB2CA57B7E67}",
+      "security_level": null
+    }
+  },
+  "objects_sha256": "6274cb203a38b01e3f243c60032790414467358a741de2b069c971f753518f8f",
+  "project_path": "D:/hahaton/detail/security_audit_model.rnp"
+}

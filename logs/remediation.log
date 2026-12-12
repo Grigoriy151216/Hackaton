@@ -1,0 +1,44 @@
+2026-12-12 18:40:25 [INFO] remediation: === Запуск исправления (dry_run=False) ===
+2026-12-12 18:40:25 [ERROR] remediation: Отчёт не прошёл проверку, изменения ЗАПРЕЩЕНЫ
+2026-12-12 18:40:26 [INFO] remediation: === Запуск исправления (dry_run=True) ===
+2026-12-12 18:40:26 [INFO] remediation: [CHANGE] id=100016 name='Стена: 200,00 мм' Encryption_Status: 'None' -> 'AES-256' (dry-run: будет изменено)
+2026-12-12 18:40:26 [INFO] remediation: [CHANGE] id=100017 name='Стена: 200,00 мм' Encryption_Status: 'None' -> 'AES-256' (dry-run: будет изменено)
+2026-12-12 18:40:26 [INFO] remediation: Dry-run: будет изменено объектов: 2
+2026-12-12 18:40:26 [INFO] remediation: === Запуск исправления (dry_run=False) ===
+2026-12-12 18:40:27 [INFO] remediation: [CHANGE] id=100016 name='Стена: 200,00 мм' Encryption_Status: 'None' -> 'AES-256' (изменено)
+2026-12-12 18:40:27 [INFO] remediation: [CHANGE] id=100017 name='Стена: 200,00 мм' Encryption_Status: 'None' -> 'AES-256' (изменено)
+2026-12-12 18:40:28 [INFO] remediation: Проект сохранён: D:/hahaton/sandbox/security_audit_model.rnp
+2026-12-12 18:40:28 [INFO] remediation: Исправлено объектов: 2, пропущено (уже AES-256): 0
+2026-12-12 18:40:28 [INFO] remediation: === Запуск исправления (dry_run=False) ===
+2026-12-12 18:40:29 [INFO] remediation: [CHANGE] id=100016 name='Стена: 200,00 мм' Encryption_Status: 'AES-256' -> 'AES-256' (без изменений: уже исправлено)
+2026-12-12 18:40:29 [INFO] remediation: [CHANGE] id=100017 name='Стена: 200,00 мм' Encryption_Status: 'AES-256' -> 'AES-256' (без изменений: уже исправлено)
+2026-12-12 18:40:29 [INFO] remediation: Все объекты из отчёта (2) уже имеют AES-256, изменений не требуется
+2026-12-12 18:47:56 [INFO] remediation: === Запуск исправления (dry_run=False) ===
+2026-12-12 18:47:56 [INFO] remediation: [CHANGE] id=100016 name='Стена: 200,00 мм' Encryption_Status: 'None' -> 'AES-256' (изменено)
+2026-12-12 18:47:56 [INFO] remediation: [CHANGE] id=100017 name='Стена: 200,00 мм' Encryption_Status: 'None' -> 'AES-256' (изменено)
+2026-12-12 18:47:57 [INFO] remediation: Проект сохранён: D:/hahaton/detail/security_audit_model.rnp
+2026-12-12 18:47:57 [INFO] remediation: Исправлено объектов: 2, пропущено (уже AES-256): 0
+2026-12-12 18:54:05 [INFO] remediation: === Запуск исправления (dry_run=False) ===
+2026-12-12 18:54:05 [ERROR] remediation: Renga не запущена или недоступна через COM
+2026-12-12 18:54:55 [INFO] remediation: === Запуск исправления (dry_run=True) ===
+2026-12-12 18:54:55 [ERROR] remediation: В Renga не открыт проект. Откройте модель .rnp и повторите запуск.
+2026-12-12 18:55:10 [INFO] remediation: === Запуск исправления (dry_run=True) ===
+2026-12-12 18:55:10 [INFO] remediation: [CHANGE] id=100016 name='Стена: 200,00 мм' Encryption_Status: 'None' -> 'AES-256' (dry-run: будет изменено)
+2026-12-12 18:55:10 [INFO] remediation: [CHANGE] id=100017 name='Стена: 200,00 мм' Encryption_Status: 'None' -> 'AES-256' (dry-run: будет изменено)
+2026-12-12 18:55:10 [INFO] remediation: Dry-run: будет изменено объектов: 2
+2026-12-12 19:53:16 [INFO] remediation: === Запуск исправления (dry_run=False) ===
+2026-12-12 19:53:17 [INFO] remediation: [CHANGE] id=100016 name='Стена: 200,00 мм' Encryption_Status: 'None' -> 'AES-256' (изменено)
+2026-12-12 19:53:17 [INFO] remediation: [CHANGE] id=100017 name='Стена: 200,00 мм' Encryption_Status: 'None' -> 'AES-256' (изменено)
+2026-12-12 19:53:18 [INFO] remediation: Проект сохранён: D:/hahaton/detail/security_audit_model.rnp
+2026-12-12 19:53:19 [INFO] remediation: Исправлено объектов: 2, пропущено (уже AES-256): 0
+2026-12-12 20:13:50 [INFO] remediation: === Запуск исправления (dry_run=False) ===
+2026-12-12 20:13:50 [ERROR] remediation: Отчёт не прошёл проверку, изменения ЗАПРЕЩЕНЫ
+2026-12-12 20:23:40 [INFO] remediation: === Запуск исправления (dry_run=False) ===
+2026-12-12 20:23:41 [INFO] remediation: [CHANGE] id=100016 name='Стена: 200,00 мм' Encryption_Status: 'None' -> 'AES-256' (изменено)
+2026-12-12 20:23:41 [INFO] remediation: [CHANGE] id=100017 name='Стена: 200,00 мм' Encryption_Status: 'None' -> 'AES-256' (изменено)
+2026-12-12 20:23:41 [INFO] remediation: Проект сохранён: D:/hahaton/detail/security_audit_model.rnp
+2026-12-12 20:23:41 [INFO] remediation: Исправлено объектов: 2, пропущено (уже AES-256): 0
+2026-12-12 20:29:23 [INFO] remediation: === Запуск исправления (dry_run=False) ===
+2026-12-12 20:29:23 [ERROR] remediation: Renga не запущена или недоступна через COM
+2026-12-12 20:32:45 [INFO] remediation: === Запуск исправления (dry_run=False) ===
+2026-12-12 20:32:45 [ERROR] remediation: Renga не запущена или недоступна через COM

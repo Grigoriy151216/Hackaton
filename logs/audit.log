@@ -1,0 +1,227 @@
+2026-12-12 18:40:24 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:40:24 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:40:25 [INFO] audit: Проект: D:/hahaton/sandbox/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 18:40:25 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 18:40:25 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 18:40:25 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 18:40:25 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 18:40:25 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 18:40:25 [INFO] audit:   [VULNERABLE] id=100016 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 18:40:25 [INFO] audit:   [VULNERABLE] id=100017 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 18:40:25 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 2 из 4
+2026-12-12 18:40:26 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:40:26 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:40:27 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:40:27 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:40:27 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:40:27 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:40:28 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:40:28 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:40:29 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:40:29 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:40:29 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:40:29 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:40:43 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:40:43 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:40:46 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:40:47 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:40:47 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:40:47 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:40:47 [INFO] audit: Проект: D:/hahaton/sandbox/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 18:40:47 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 18:40:47 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 18:40:47 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 18:40:47 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 18:40:47 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 18:40:47 [INFO] audit:   [VULNERABLE] id=100016 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 18:40:47 [INFO] audit:   [VULNERABLE] id=100017 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 18:40:47 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 2 из 4
+2026-12-12 18:46:27 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:46:27 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:46:28 [INFO] audit: Проект: D:/hahaton/detail/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 18:46:28 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 18:46:28 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 18:46:28 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 18:46:28 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 18:46:28 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 18:46:28 [INFO] audit:   [VULNERABLE] id=100016 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 18:46:28 [INFO] audit:   [VULNERABLE] id=100017 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 18:46:28 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 2 из 4
+2026-12-12 18:47:56 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:47:56 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:47:56 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:47:56 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:47:57 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:47:57 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:48:05 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:48:05 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:48:05 [INFO] audit: Проект: D:/hahaton/detail/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 18:48:05 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 18:48:05 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 18:48:05 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 18:48:05 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 18:48:05 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 18:48:05 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 0 из 4
+2026-12-12 18:48:10 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:48:10 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:48:26 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:48:26 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:48:26 [INFO] audit: Проект: D:/hahaton/detail/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 18:48:26 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 18:48:26 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 18:48:26 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 18:48:26 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 18:48:26 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 18:48:26 [INFO] audit:   [VULNERABLE] id=100016 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 18:48:26 [INFO] audit:   [VULNERABLE] id=100017 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 18:48:26 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 2 из 4
+2026-12-12 18:53:58 [ERROR] audit: Renga не запущена или недоступна через COM
+2026-12-12 18:55:10 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:55:10 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:57:04 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:57:04 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 18:57:17 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 18:57:17 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 19:45:07 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 19:45:07 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 19:45:07 [INFO] audit: Проект: D:/hahaton/detail/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 19:45:07 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 19:45:07 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 19:45:07 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 19:45:07 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 19:45:07 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 19:45:07 [INFO] audit:   [VULNERABLE] id=100016 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 19:45:07 [INFO] audit:   [VULNERABLE] id=100017 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 19:45:07 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 2 из 4
+2026-12-12 19:45:50 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 19:45:50 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 19:45:51 [INFO] audit: Проект: D:/hahaton/detail/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 19:45:51 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 19:45:51 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 19:45:51 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 19:45:51 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 19:45:51 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 19:45:51 [INFO] audit:   [VULNERABLE] id=100016 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 19:45:51 [INFO] audit:   [VULNERABLE] id=100017 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 19:45:51 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 2 из 4
+2026-12-12 19:48:18 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 19:48:18 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 19:48:18 [INFO] audit: Проект: D:/hahaton/detail/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 19:48:18 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 19:48:18 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 19:48:18 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 19:48:18 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 19:48:18 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 19:48:18 [INFO] audit:   [VULNERABLE] id=100016 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 19:48:18 [INFO] audit:   [VULNERABLE] id=100017 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 19:48:18 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 2 из 4
+2026-12-12 19:52:57 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 19:52:57 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 19:52:57 [INFO] audit: Проект: D:/hahaton/detail/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 19:52:57 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 19:52:57 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 19:52:57 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 19:52:57 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 19:52:57 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 19:52:57 [INFO] audit:   [VULNERABLE] id=100016 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 19:52:57 [INFO] audit:   [VULNERABLE] id=100017 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 19:52:57 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 2 из 4
+2026-12-12 19:53:17 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 19:53:17 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 19:53:17 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 19:53:17 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 19:53:18 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 19:53:18 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 19:53:34 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 19:53:34 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 19:53:45 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 19:53:45 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 19:53:49 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 19:53:50 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 19:53:50 [INFO] audit: Проект: D:/hahaton/detail/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 19:53:50 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 19:53:50 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 19:53:50 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 19:53:50 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 19:53:50 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 19:53:50 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 0 из 4
+2026-12-12 19:53:57 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 19:53:58 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 19:54:09 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 19:54:09 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 19:54:10 [INFO] audit: Проект: D:/hahaton/detail/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 19:54:10 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 19:54:10 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 19:54:10 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 19:54:10 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 19:54:10 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 19:54:10 [INFO] audit:   [VULNERABLE] id=100016 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 19:54:10 [INFO] audit:   [VULNERABLE] id=100017 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 19:54:10 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 2 из 4
+2026-12-12 19:57:22 [ERROR] audit: Renga не запущена или недоступна через COM
+2026-12-12 19:58:06 [WARNING] audit: Свойство Security_Level не зарегистрировано в проекте
+2026-12-12 19:58:06 [WARNING] audit: Свойство Encryption_Status не зарегистрировано в проекте
+2026-12-12 19:58:07 [INFO] audit: Проект: C:/Program Files/Renga Standard/Samples/House.rnp; объектов в модели: 226
+2026-12-12 19:58:07 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 0
+2026-12-12 19:58:07 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 0 из 0
+2026-12-12 20:05:48 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 20:05:49 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 20:05:49 [INFO] audit: Проект: D:/hahaton/detail/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 20:05:49 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 20:05:49 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 20:05:49 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 20:05:49 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 20:05:49 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 20:05:49 [INFO] audit:   [VULNERABLE] id=100016 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 20:05:49 [INFO] audit:   [VULNERABLE] id=100017 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 20:05:49 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 2 из 4
+2026-12-12 20:13:06 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 20:13:06 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 20:13:06 [INFO] audit: Проект: D:/hahaton/detail/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 20:13:06 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 20:13:06 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 20:13:06 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 20:13:06 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 20:13:06 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 20:13:06 [INFO] audit:   [VULNERABLE] id=100016 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 20:13:06 [INFO] audit:   [VULNERABLE] id=100017 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 20:13:06 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 2 из 4
+2026-12-12 20:23:34 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 20:23:34 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 20:23:34 [INFO] audit: Проект: D:/hahaton/detail/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 20:23:34 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 20:23:34 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 20:23:34 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 20:23:34 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 20:23:34 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 20:23:34 [INFO] audit:   [VULNERABLE] id=100016 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 20:23:34 [INFO] audit:   [VULNERABLE] id=100017 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 20:23:34 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 2 из 4
+2026-12-12 20:23:40 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 20:23:40 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 20:23:40 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 20:23:40 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 20:23:41 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 20:23:41 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 20:26:33 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 20:26:33 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 20:26:33 [INFO] audit: Проект: D:/hahaton/detail/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 20:26:33 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 20:26:33 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 20:26:33 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 20:26:33 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 20:26:33 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 20:26:33 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 0 из 4
+2026-12-12 20:27:04 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 20:27:04 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 20:27:47 [WARNING] audit: Найдено 2 свойств Security_Level, используется {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4} (заполнено у 6 объектов)
+2026-12-12 20:27:47 [WARNING] audit: Найдено 2 свойств Encryption_Status, используется {B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B} (заполнено у 6 объектов)
+2026-12-12 20:27:47 [INFO] audit: Проект: D:/hahaton/detail/security_audit_model.rnp; объектов в модели: 14
+2026-12-12 20:27:47 [INFO] audit: Этап 1. Найдено объектов с Security_Level = Top_Secret: 4
+2026-12-12 20:27:47 [INFO] audit:   [TOP_SECRET] id=100016 name=Стена: 200,00 мм
+2026-12-12 20:27:47 [INFO] audit:   [TOP_SECRET] id=100017 name=Стена: 200,00 мм
+2026-12-12 20:27:47 [INFO] audit:   [TOP_SECRET] id=100019 name=Стена: 200,00 мм
+2026-12-12 20:27:47 [INFO] audit:   [TOP_SECRET] id=100021 name=Стена: 200,00 мм
+2026-12-12 20:27:47 [INFO] audit:   [VULNERABLE] id=100016 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 20:27:47 [INFO] audit:   [VULNERABLE] id=100017 name=Стена: 200,00 мм Encryption_Status='None'
+2026-12-12 20:27:47 [INFO] audit: Этап 2. Уязвимых объектов (Missing Encryption): 2 из 4
